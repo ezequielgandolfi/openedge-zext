@@ -2,7 +2,7 @@
     "name": "openedge-zext",
     "displayName": "OpenEdge ABL (Progress 4GL)",
     "description": "OpenEdge ABL Extension for VSCode",
-    "version": "1.0.3",
+    "version": "1.0.5",
     "publisher": "ezequielgandolfi",
     "author": "Ezequiel Gandolfi",
     "license": "Apache-2.0",
@@ -229,7 +229,7 @@
         ]
     },
     "scripts": {
-        "clear": "del .\\out\\* /S /Q 2>NUL && rmdir /S /Q .\\out 2>NUL || exit 0",
+        "clear": "node -e \"require('fs').rmSync('out', { recursive: true, force: true })\"",
         "vscode:prepublish": "npm run compile",
         "compile": "tsc -p ./",
         "watch": "tsc -watch -p ./",

@@ -9,3 +9,4 @@ package-lock.json
 **/tslint.json
 **/*.map
 **/*.ts
+.DS_Store
